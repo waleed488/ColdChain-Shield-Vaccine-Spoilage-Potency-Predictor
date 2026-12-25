@@ -1,0 +1,19 @@
+{
+  "config": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "knn_k": 15
+  },
+  "dataset_rows": 2000,
+  "spoilage_rate": 0.1175,
+  "regression_metrics": {
+    "r2": 0.8851,
+    "rmse": 3.38,
+    "mae": 2.72
+  },
+  "classification_metrics": {
+    "knn_k": 15,
+    "accuracy": 0.9525,
+    "roc_auc": 0.9906
+  }
+}
